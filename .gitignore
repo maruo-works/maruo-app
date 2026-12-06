@@ -1,0 +1,17 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 道具が作るもの
+node_modules/
+dist/
+.cache/
+supabase/.temp/
+
+# データの控え（タスクの中身が入る）
+backup/
+*.dump
+*.csv

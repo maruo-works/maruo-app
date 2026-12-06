@@ -1,0 +1,7 @@
+# Cloudflare Pages が付ける応答ヘッダー。
+# connect-src は自分の Supabase プロジェクトの URL にする（ほかの人が使うときは書き換える）。
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://kxeghfwqppzelgukscvb.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Strict-Transport-Security: max-age=31536000
